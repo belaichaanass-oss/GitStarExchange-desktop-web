@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>GitStarExchange.Web</RootNamespace>
+    <AssemblyName>GitStarExchange.Web</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj" />
+    <ProjectReference Include="..\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj" />
+    <ProjectReference Include="..\GitStarExchange.Data\GitStarExchange.Data.csproj" />
+  </ItemGroup>
+</Project>

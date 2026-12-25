@@ -1,0 +1,51 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11123.170
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitStarExchange.Contracts", "src\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj", "{A1000001-5B2C-4E11-9D1A-202600000001}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "GitStarExchange.BusinessEngine", "src\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj", "{A1000002-5B2C-4E11-9D1A-202600000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitStarExchange.Data", "src\GitStarExchange.Data\GitStarExchange.Data.csproj", "{A1000003-5B2C-4E11-9D1A-202600000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitStarExchange.Web", "src\GitStarExchange.Web\GitStarExchange.Web.csproj", "{A1000004-5B2C-4E11-9D1A-202600000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitStarExchange.Desktop", "src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj", "{A1000005-5B2C-4E11-9D1A-202600000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitStarExchange.Tests", "tests\GitStarExchange.Tests\GitStarExchange.Tests.csproj", "{A1000006-5B2C-4E11-9D1A-202600000006}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1000001-5B2C-4E11-9D1A-202600000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000001-5B2C-4E11-9D1A-202600000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000001-5B2C-4E11-9D1A-202600000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000001-5B2C-4E11-9D1A-202600000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1000002-5B2C-4E11-9D1A-202600000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000002-5B2C-4E11-9D1A-202600000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000002-5B2C-4E11-9D1A-202600000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000002-5B2C-4E11-9D1A-202600000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1000003-5B2C-4E11-9D1A-202600000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000003-5B2C-4E11-9D1A-202600000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000003-5B2C-4E11-9D1A-202600000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000003-5B2C-4E11-9D1A-202600000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1000004-5B2C-4E11-9D1A-202600000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000004-5B2C-4E11-9D1A-202600000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000004-5B2C-4E11-9D1A-202600000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000004-5B2C-4E11-9D1A-202600000004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1000005-5B2C-4E11-9D1A-202600000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000005-5B2C-4E11-9D1A-202600000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000005-5B2C-4E11-9D1A-202600000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000005-5B2C-4E11-9D1A-202600000005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1000006-5B2C-4E11-9D1A-202600000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1000006-5B2C-4E11-9D1A-202600000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1000006-5B2C-4E11-9D1A-202600000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1000006-5B2C-4E11-9D1A-202600000006}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

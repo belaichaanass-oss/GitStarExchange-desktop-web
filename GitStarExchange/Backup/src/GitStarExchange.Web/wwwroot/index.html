@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitStarExchange .NET — Communauté C# &amp; VB.NET</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ÉCRAN DE CONNEXION / INSCRIPTION -->
+  <div id="auth-screen" class="auth-screen hidden">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-logo">★</div>
+        <div>
+          <h1>GitStarExchange <span>.NET</span></h1>
+          <p>Vitrine open source &amp; échange éthique de visibilité — C# + VB.NET + LocalDB</p>
+        </div>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login">Connexion</button>
+        <button class="auth-tab" data-auth-tab="register">Inscription (+50 crédits)</button>
+      </div>
+
+      <form id="login-form" class="auth-form">
+        <label>E-mail ou nom d'utilisateur
+          <input type="text" id="login-identifier" placeholder="ex: anas@gitstar.local" required />
+        </label>
+        <label>Mot de passe
+          <input type="password" id="login-password" placeholder="••••••••" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Se connecter</button>
+      </form>
+
+      <form id="register-form" class="auth-form hidden">
+        <div class="grid-2">
+          <label>Nom d'utilisateur
+            <input type="text" id="reg-username" placeholder="ex: leila_dev" required />
+          </label>
+          <label>Nom affiché
+            <input type="text" id="reg-display" placeholder="Leila Dev" />
+          </label>
+        </div>
+        <label>Adresse e-mail
+          <input type="email" id="reg-email" placeholder="leila@exemple.com" required />
+        </label>
+        <div class="grid-2">
+          <label>Mot de passe (6+ car.)
+            <input type="password" id="reg-password" required minlength="6" />
+          </label>
+          <label>Pseudo GitHub (optionnel)
+            <input type="text" id="reg-github" placeholder="octocat" />
+          </label>
+        </div>
+        <label>Bio rapide
+          <input type="text" id="reg-bio" placeholder="Développeur .NET / Open source" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Créer mon compte</button>
+      </form>
+
+      <div class="demo-accounts">
+        <div class="demo-title">Comptes de démonstration (clic rapide)</div>
+        <div class="demo-grid">
+          <button type="button" class="demo-pill" data-demo="anas@gitstar.local" data-pass="Admin123!">
+            <strong>anas</strong><span>Admin · 165 cr</span>
+          </button>
+          <button type="button" class="demo-pill" data-demo="sara@gitstar.local" data-pass="Demo123!">
+            <strong>sara</strong><span>Membre · 120 cr</span>
+          </button>
+          <button type="button" class="demo-pill" data-demo="karim@gitstar.local" data-pass="Demo123!">
+            <strong>karim</strong><span>Membre · 95 cr</span>
+          </button>
+          <button type="button" class="demo-pill" data-demo="nadia@gitstar.local" data-pass="Demo123!">
+            <strong>nadia</strong><span>Membre · 140 cr</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="auth-tech-footer">
+        <span>ASP.NET Core 10 (C#)</span>
+        <span>•</span>
+        <span>Moteur métier VB.NET</span>
+        <span>•</span>
+        <span>SQL Server LocalDB</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION PRINCIPALE -->
+  <div id="app-shell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo sm">★</div>
+        <div>
+          <div class="brand-name">GitStarExchange</div>
+          <div class="brand-sub">Visual Studio · .NET 10</div>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">◈</span> Tableau de bord
+        </button>
+        <button class="nav-item" data-view="exchange">
+          <span class="nav-icon">⇄</span> Place d'échange
+        </button>
+        <button class="nav-item" data-view="repos">
+          <span class="nav-icon">⬡</span> Mes dépôts
+        </button>
+        <button class="nav-item" data-view="campaigns">
+          <span class="nav-icon">◎</span> Mes campagnes
+        </button>
+        <button class="nav-item" data-view="wallet">
+          <span class="nav-icon">◆</span> Portefeuille
+        </button>
+        <button class="nav-item" data-view="leaderboard">
+          <span class="nav-icon">♛</span> Classement
+        </button>
+        <button class="nav-item admin-only hidden" data-view="admin" id="nav-admin">
+          <span class="nav-icon">⚙</span> Administration
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="stack-pill">
+          <div><span class="dot green"></span> API C# / LocalDB</div>
+          <div><span class="dot gold"></span> Moteur VB.NET actif</div>
+        </div>
+        <div class="user-card">
+          <div class="avatar" id="sidebar-avatar">A</div>
+          <div class="user-meta">
+            <div class="user-name" id="sidebar-name">Utilisateur</div>
+            <div class="user-rank" id="sidebar-rank">Membre</div>
+          </div>
+          <button id="btn-logout" class="icon-btn" title="Se déconnecter">⎋</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Tableau de bord</h2>
+          <p id="page-subtitle" class="muted">Vue d'ensemble de vos crédits, dépôts et échanges communautaires.</p>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-daily-bonus" class="btn btn-gold hidden">
+            🎁 Bonus du jour (+10)
+          </button>
+          <div class="credit-badge" title="Solde de crédits disponible">
+            <span class="star-symbol">★</span>
+            <strong id="header-credits">0</strong>
+            <span>crédits</span>
+          </div>
+          <button id="btn-refresh" class="btn btn-secondary" title="Actualiser">↻</button>
+        </div>
+      </header>
+
+      <div id="ethical-banner" class="ethical-banner">
+        <strong>Note éthique &amp; CGU GitHub :</strong>
+        GitStarExchange privilégie la <em>découverte de projets</em> et le <em>feedback technique constructif</em>
+        (+3 crédits bonus qualité) avec limite quotidienne et détection d'anomalies (moteur VB.NET), afin d'éviter toute manipulation artificielle.
+      </div>
+
+      <!-- VUES -->
+      <section id="view-dashboard" class="view active"></section>
+      <section id="view-exchange" class="view hidden"></section>
+      <section id="view-repos" class="view hidden"></section>
+      <section id="view-campaigns" class="view hidden"></section>
+      <section id="view-wallet" class="view hidden"></section>
+      <section id="view-leaderboard" class="view hidden"></section>
+      <section id="view-admin" class="view hidden"></section>
+    </main>
+  </div>
+
+  <!-- MODAL GÉNÉRIQUE -->
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Titre</h3>
+        <button id="modal-close" class="icon-btn">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- NOTIFICATIONS TOAST -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

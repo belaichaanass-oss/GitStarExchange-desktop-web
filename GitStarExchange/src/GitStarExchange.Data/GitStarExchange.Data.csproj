@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="Current">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>GitStarExchange.Data</RootNamespace>
+    <AssemblyName>GitStarExchange.Data</AssemblyName>
+    <FileUpgradeFlags>40</FileUpgradeFlags>
+    <UpgradeBackupLocation>C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\</UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="9.0.21" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj" />
+    <ProjectReference Include="..\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj" />
+  </ItemGroup>
+</Project>

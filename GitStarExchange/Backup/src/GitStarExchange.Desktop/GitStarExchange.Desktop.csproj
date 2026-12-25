@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RootNamespace>GitStarExchange.Desktop</RootNamespace>
+    <AssemblyName>GitStarExchange.Desktop</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj" />
+    <ProjectReference Include="..\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj" />
+  </ItemGroup>
+</Project>

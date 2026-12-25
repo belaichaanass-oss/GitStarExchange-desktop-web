@@ -1,0 +1,20 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "tâche-",
+      "appliesTo": "/",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "tâche-",
+      "appliesTo": "/",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "tâche-GitStarExchange",
+      "appliesTo": "GitStarExchange/",
+      "type": "launch"
+    }
+  ]
+}

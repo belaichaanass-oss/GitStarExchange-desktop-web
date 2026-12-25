@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="Current">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>GitStarExchange.BusinessEngine</RootNamespace>
+    <AssemblyName>GitStarExchange.BusinessEngine</AssemblyName>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <MyType>Empty</MyType>
+    <FileUpgradeFlags>40</FileUpgradeFlags>
+    <UpgradeBackupLocation>C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\</UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj" />
+  </ItemGroup>
+</Project>

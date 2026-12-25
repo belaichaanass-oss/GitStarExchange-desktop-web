@@ -1,0 +1,366 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+ <html xmlns:msxsl="urn:schemas-microsoft-com:xslt"><head><meta content="en-us" http-equiv="Content-Language" /><meta content="text/html; charset=utf-16" http-equiv="Content-Type" /><title _locID="ConversionReport0">
+          Rapport de migration
+        </title><style> 
+                    /* Body style, for the entire document */
+                    body
+                    {
+                        background: #F3F3F4;
+                        color: #1E1E1F;
+                        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                        padding: 0;
+                        margin: 0;
+                    }
+
+                    /* Header1 style, used for the main title */
+                    h1
+                    {
+                        padding: 10px 0px 10px 10px;
+                        font-size: 21pt;
+                        background-color: #E2E2E2;
+                        border-bottom: 1px #C1C1C2 solid; 
+                        color: #201F20;
+                        margin: 0;
+                        font-weight: normal;
+                    }
+
+                    /* Header2 style, used for "Overview" and other sections */
+                    h2
+                    {
+                        font-size: 18pt;
+                        font-weight: normal;
+                        padding: 15px 0 5px 0;
+                        margin: 0;
+                    }
+
+                    /* Header3 style, used for sub-sections, such as project name */
+                    h3
+                    {
+                        font-weight: normal;
+                        font-size: 15pt;
+                        margin: 0;
+                        padding: 15px 0 5px 0;
+                        background-color: transparent;
+                    }
+
+                    /* Color all hyperlinks one color */
+                    a
+                    {
+                        color: #1382CE;
+                    }
+
+                    /* Table styles */ 
+                    table
+                    {
+                        border-spacing: 0 0;
+                        border-collapse: collapse;
+                        font-size: 10pt;
+                    }
+
+                    table th
+                    {
+                        background: #E7E7E8;
+                        text-align: left;
+                        text-decoration: none;
+                        font-weight: normal;
+                        padding: 3px 6px 3px 6px;
+                    }
+
+                    table td
+                    {
+                        vertical-align: top;
+                        padding: 3px 6px 5px 5px;
+                        margin: 0px;
+                        border: 1px solid #E7E7E8;
+                        background: #F7F7F8;
+                    }
+
+                    /* Local link is a style for hyperlinks that link to file:/// content, there are lots so color them as 'normal' text until the user mouse overs */
+                    .localLink
+                    {
+                        color: #1E1E1F;
+                        background: #EEEEED;
+                        text-decoration: none;
+                    }
+
+                    .localLink:hover
+                    {
+                        color: #1382CE;
+                        background: #FFFF99;
+                        text-decoration: none;
+                    }
+
+                    /* Center text, used in the over views cells that contain message level counts */ 
+                    .textCentered
+                    {
+                        text-align: center;
+                    }
+
+                    /* The message cells in message tables should take up all avaliable space */
+                    .messageCell
+                    {
+                        width: 100%;
+                    }
+
+                    /* Padding around the content after the h1 */ 
+                    #content 
+                    {
+	                    padding: 0px 12px 12px 12px; 
+                    }
+
+                    /* The overview table expands to width, with a max width of 97% */ 
+                    #overview table
+                    {
+                        width: auto;
+                        max-width: 75%; 
+                    }
+
+                    /* The messages tables are always 97% width */
+                    #messages table
+                    {
+                        width: 97%;
+                    }
+
+                    /* All Icons */
+                    .IconSuccessEncoded, .IconInfoEncoded, .IconWarningEncoded, .IconErrorEncoded
+                    {
+                        min-width:18px;
+                        min-height:18px; 
+                        background-repeat:no-repeat;
+                        background-position:center;
+                    }
+
+                    /* Success icon encoded */
+                    .IconSuccessEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconSuccess#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABcElEQVR4Xq2TsUsCURzHv15g8ZJcBWlyiYYgCIWcb9DFRRwMW5TA2c0/QEFwFkxxUQdxVlBwCYWOi6IhWgQhBLHJUCkhLr/BW8S7gvrAg+N+v8/v+x68Z8MGy+XSCyABQAXgBgHGALoASkIIDWSLeLBetdHryMjd5IxQPWT4rn1c/P7+xxp72Cs9m5SZ0Bq2vPnbPFafK2zDvmNHypdC0BPkLlQhxJsCAhQoZwdZU5mwxh720qGo8MzTxTTKZDPCx2HoVzp6lz0Q9tKhyx0kGs8Ny+TkWRKk8lCROwEduhyg9l/6lunOPSfmH3NUH6uQ0KHLAe7JYvJjevm+DAMGJHToKtigE+vwvIidxLamb8IBY9e+C5LiXREkfho3TSd06HJA13/oh6T51MTsfQbHrsMynQ5dDihFjiK8JJAU9AKIWTp76dCVN7HWHrajmUEGvyF9nkbAE6gLIS7kTUyuf2gscLoJrElZo/Mvj+nPz/kLTmfnEwP3tB0AAAAASUVORK5CYII=);
+                    }
+
+                    /* Information icon encoded */
+                    .IconInfoEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconInformation#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABHElEQVR4Xs2TsUoDQRRF7wwoziokjZUKadInhdhukR9YP8DMX1hYW+QvdsXa/QHBbcXC7W0CamWTQnclFutceIQJwwaWNLlwm5k5d94M76mmaeCrrmsLYOocY12FcxZFUeozCqKqqgYA8uevv1H6VuPxcwlfk5N92KHBxfFeCSAxxswlYAW/Xr989x/mv9gkhtyMDhcAxgzRsp7flj8B/HF1RsMXq+NZMkopaHe7lbKxQUEIGbKsYNoGn969060hZBkQex/W8oRQwsQaW2o3Ago2SVcJUzAgY3N0lTCZZm+zPS8HB51gMmS1DEYyOz9acKO1D8JWTlafKIMxdhvlfdyT94Vv5h7P8Ky7nQzACmhvKq3zk3PjW9asz9D/1oigecsioooAAAAASUVORK5CYII=);
+                    }
+
+                    /* Warning icon encoded */
+                    .IconWarningEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconWarning#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAx0lEQVR4XpWSMQ7CMAxFf4xAyBMLCxMrO8dhaBcuwdCJS3RJBw7SA/QGTCxdWJgiQYWKXJWKIXHIlyw5lqr34tQgEOdcBsCOx5yZK3hCCKdYXneQkh4pEfqzLfu+wVDSyyzFoJjfz9NB+pAF+eizx2Vruts0k15mPgvS6GYvpVtQhB61IB/dk6AF6fS4Ben0uIX5odtFe8Q/eW1KvFeH4e8khT6+gm5B+t3juyDt7n0jpe+CANTd+oTUjN/U3yVaABnSUjFz/gFq44JaVSCXeQAAAABJRU5ErkJggg==);
+                    }
+
+                    /* Error icon encoded */
+                    .IconErrorEncoded
+                    {
+                        /* Note: Do not delete the comment below. It is used to verify the correctness of the encoded image resource below before the product is released */
+                        /* [---XsltValidateInternal-Base64EncodedImage:IconError#Begin#background-image: url(data:image/png;base64,#Separator#);#End#] */
+                        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABQElEQVR4XqWTvUoEQRCE6wYPZUA80AfwAQz23uCMjA7MDRQEIzPBVEyNTQUFIw00vcQTTMzuAh/AxEQQT8HF/3G/oGGnEUGuoNnd6qoZuqltyKEsyzVJq5I6rnUp6SjGeGhESikzzlc1eL7opfuVbrqbU1Zw9NCgtQMaZpY0eNnaaL2fHusvTK5vKu7sjSS1Y4y3QUA6K3e3Mau5UFDyMP7tYF9o8cAHZv68vipoIJg971PZIZ5HiwdvYGGvFVFHmGmZ2MxwmQYPXubPl9Up0tfoMQGetXd6mRbvhBw+boZ6WF7Mbv1+GsHRk0fQmPAH1GfmZirbCfDJ61tw3Px8/8pZsPAG4jlVhcPgZ7adwNWBB68lkRQWFiTgFlbnLY3DGGM7izIJIyT/jjIvEJw6fdJTc6krDzh6aMwMP9bvDH4ADSsa9uSWVJkAAAAASUVORK5CYII=);
+                    }
+                 </style><script type="text/javascript" language="javascript"> 
+          
+            // Startup 
+            // Hook up the the loaded event for the document/window, to linkify the document content
+            var startupFunction = function() { linkifyElement("messages"); };
+            
+            if(window.attachEvent)
+            {
+              window.attachEvent('onload', startupFunction);
+            }
+            else if (window.addEventListener) 
+            {
+              window.addEventListener('load', startupFunction, false);
+            }
+            else 
+            {
+              document.addEventListener('load', startupFunction, false);
+            } 
+            
+            // Toggles the visibility of table rows with the specified name 
+            function toggleTableRowsByName(name)
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  if(!!currentName && currentName.indexOf(name) == 0)
+                  {
+                      var isVisible = allRows[i].style.display == ''; 
+                      isVisible ? allRows[i].style.display = 'none' : allRows[i].style.display = '';
+                  }
+               }
+            }
+            
+            function scrollToFirstVisibleRow(name) 
+            {
+               var allRows = document.getElementsByTagName('tr');
+               for (i=0; i < allRows.length; i++)
+               {
+                  var currentName = allRows[i].getAttribute('name');
+                  var isVisible = allRows[i].style.display == ''; 
+                  if(!!currentName && currentName.indexOf(name) == 0 && isVisible)
+                  {
+                     allRows[i].scrollIntoView(true); 
+                     return true; 
+                  }
+               }
+               
+               return false;
+            }
+            
+            // Linkifies the specified text content, replaces candidate links with html links 
+            function linkify(text)
+            {
+                 if(!text || 0 === text.length)
+                 {
+                     return text; 
+                 }
+
+                 // Find http, https and ftp links and replace them with hyper links 
+                 var urlLink = /(http|https|ftp)\:\/\/[a-zA-Z0-9\-\.]+(:[a-zA-Z0-9]*)?\/?([a-zA-Z0-9\-\._\?\,\/\\\+&%\$#\=~;\{\}])*/gi;
+                 
+                 return text.replace(urlLink, '<a href="$&">$&</a>') ;
+            }
+            
+            // Linkifies the specified element by ID
+            function linkifyElement(id)
+            {
+                var element = document.getElementById(id);
+                if(!!element)
+                {
+                  element.innerHTML = linkify(element.innerHTML); 
+                }
+            }
+            
+            function ToggleMessageVisibility(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              toggleTableRowsByName("MessageRowClass" + projectName);
+              toggleTableRowsByName('MessageRowHeaderShow' + projectName);
+              toggleTableRowsByName('MessageRowHeaderHide' + projectName); 
+            }
+            
+            function ScrollToFirstVisibleMessage(projectName)
+            {
+              if(!projectName || 0 === projectName.length)
+              {
+                return; 
+              }
+              
+              // First try the 'Show messages' row
+              if(!scrollToFirstVisibleRow('MessageRowHeaderShow' + projectName))
+              {
+                // Failed to find a visible row for 'Show messages', try an actual message row 
+                scrollToFirstVisibleRow('MessageRowClass' + projectName); 
+              }
+            }
+           </script></head><body><h1 _locID="ConversionReport">
+          Rapport de migration - GitStarExchange</h1><div id="content"><h2 _locID="OverviewTitle">Vue d'ensemble</h2><div id="overview"><table><tr><th></th><th _locID="ProjectTableHeader">Projet</th><th _locID="PathTableHeader">Chemin d'accès</th><th _locID="ErrorsTableHeader">Erreurs</th><th _locID="WarningsTableHeader">Avertissements</th><th _locID="MessagesTableHeader">Messages</th></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.Tests">GitStarExchange.Tests</a></strong></td><td>tests\GitStarExchange.Tests\GitStarExchange.Tests.csproj</td><td class="textCentered"><a href="#GitStarExchange.TestsError">2</a></td><td class="textCentered"><a href="#GitStarExchange.TestsWarning">7</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.Tests'); return false;">10</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.BusinessEngine">GitStarExchange.BusinessEngine</a></strong></td><td>src\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj</td><td class="textCentered"><a href="#GitStarExchange.BusinessEngineError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.BusinessEngine'); return false;">10</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.Contracts">GitStarExchange.Contracts</a></strong></td><td>src\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj</td><td class="textCentered"><a href="#GitStarExchange.ContractsError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.Contracts'); return false;">4</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.Data">GitStarExchange.Data</a></strong></td><td>src\GitStarExchange.Data\GitStarExchange.Data.csproj</td><td class="textCentered"><a href="#GitStarExchange.DataError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.Data'); return false;">6</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.Desktop">GitStarExchange.Desktop</a></strong></td><td>src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj</td><td class="textCentered"><a href="#GitStarExchange.DesktopError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.Desktop'); return false;">9</a></td></tr><tr><td class="IconErrorEncoded" /><td><strong><a href="#GitStarExchange.Web">GitStarExchange.Web</a></strong></td><td>src\GitStarExchange.Web\GitStarExchange.Web.csproj</td><td class="textCentered"><a href="#GitStarExchange.WebError">2</a></td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('GitStarExchange.Web'); return false;">10</a></td></tr><tr><td class="IconWarningEncoded" /><td><strong><a href="#Solution"><span _locID="OverviewSolutionSpan">Solution</span></a></strong></td><td>GitStarExchange.sln</td><td class="textCentered"><a>0</a></td><td class="textCentered"><a href="#SolutionWarning">1</a></td><td class="textCentered"><a href="#" onclick="ScrollToFirstVisibleMessage('Solution'); return false;">2</a></td></tr></table></div><h2 _locID="SolutionAndProjectsTitle">Solution et projets</h2><div id="messages"><a name="GitStarExchange.Tests" /><h3>GitStarExchange.Tests</h3><table><tr id="GitStarExchange.TestsHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.Tests"><td class="IconErrorEncoded"><a name="GitStarExchange.TestsError" /></td><td class="messageCell"><strong>tests\GitStarExchange.Tests\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.Tests"><td class="IconErrorEncoded"><a name="GitStarExchange.TestsError" /></td><td class="messageCell"><strong>tests\GitStarExchange.Tests\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\Application.xaml</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.visualstudio.testadapter.dll:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.visualstudio.testadapter.dll</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.reporters.netcoreapp10.dll:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.reporters.netcoreapp10.dll</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.utility.netcoreapp10.dll:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.utility.netcoreapp10.dll</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x86\testhost.x86.exe:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.x86.exe</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x86\testhost.x86.dll:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.x86.dll</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.exe:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.exe</span></td></tr><tr name="WarningRowClassGitStarExchange.Tests"><td class="IconWarningEncoded"><a name="GitStarExchange.TestsWarning" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.dll:
+        </strong><span>Impossible de générer le projet sauvegardé. Le projet contient le fichier lié : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.dll</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.Tests"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.TestsMessage" onclick="ToggleMessageVisibility('GitStarExchange.Tests'); return false;">
+          Afficher 10 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>tests\GitStarExchange.Tests\GitStarExchange.Tests.csproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\GitStarExchange.Tests.csproj</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>tests\GitStarExchange.Tests\BusinessEngineTests.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\BusinessEngineTests.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.visualstudio.testadapter.dll:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.visualstudio.testadapter.dll</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.reporters.netcoreapp10.dll:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.reporters.netcoreapp10.dll</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\xunit.runner.visualstudio\2.8.2\build\net6.0\xunit.runner.utility.netcoreapp10.dll:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\xunit.runner.utility.netcoreapp10.dll</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x86\testhost.x86.exe:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.x86.exe</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x86\testhost.x86.dll:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.x86.dll</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.exe:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.exe</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>..\..\..\.nuget\packages\microsoft.testplatform.testhost\17.12.0\build\netcoreapp3.1\x64\testhost.dll:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\tests\GitStarExchange.Tests\testhost.dll</span></td></tr><tr name="MessageRowClassGitStarExchange.Tests" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.TestsMessage" /></td><td class="messageCell"><strong>tests\GitStarExchange.Tests\GitStarExchange.Tests.csproj:
+        </strong><span>Projet correctement migré</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.Tests"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.TestsMessage" onclick="ToggleMessageVisibility('GitStarExchange.Tests'); return false;">
+          Masquer 10 messages supplémentaires
+        </a></td></tr></table><a name="GitStarExchange.BusinessEngine" /><h3>GitStarExchange.BusinessEngine</h3><table><tr id="GitStarExchange.BusinessEngineHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.BusinessEngine"><td class="IconErrorEncoded"><a name="GitStarExchange.BusinessEngineError" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.BusinessEngine"><td class="IconErrorEncoded"><a name="GitStarExchange.BusinessEngineError" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\Application.xaml</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.BusinessEngine"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.BusinessEngineMessage" onclick="ToggleMessageVisibility('GitStarExchange.BusinessEngine'); return false;">
+          Afficher 10 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\CampaignPlanner.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\CampaignPlanner.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\CreditEngine.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\CreditEngine.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\CreditRules.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\CreditRules.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\ExchangeValidator.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\ExchangeValidator.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\GitHubUrlParser.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\GitHubUrlParser.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\GrowthAnalyticsService.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\GrowthAnalyticsService.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\PasswordSecurityHelper.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\PasswordSecurityHelper.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\ReputationCalculator.vb:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.BusinessEngine\ReputationCalculator.vb</span></td></tr><tr name="MessageRowClassGitStarExchange.BusinessEngine" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.BusinessEngineMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.BusinessEngine\GitStarExchange.BusinessEngine.vbproj:
+        </strong><span>Projet correctement migré</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.BusinessEngine"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.BusinessEngineMessage" onclick="ToggleMessageVisibility('GitStarExchange.BusinessEngine'); return false;">
+          Masquer 10 messages supplémentaires
+        </a></td></tr></table><a name="GitStarExchange.Contracts" /><h3>GitStarExchange.Contracts</h3><table><tr id="GitStarExchange.ContractsHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.Contracts"><td class="IconErrorEncoded"><a name="GitStarExchange.ContractsError" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.Contracts"><td class="IconErrorEncoded"><a name="GitStarExchange.ContractsError" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\Application.xaml</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.Contracts"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.ContractsMessage" onclick="ToggleMessageVisibility('GitStarExchange.Contracts'); return false;">
+          Afficher 4 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.Contracts" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.ContractsMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\GitStarExchange.Contracts.csproj</span></td></tr><tr name="MessageRowClassGitStarExchange.Contracts" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.ContractsMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\Dtos\ExchangeDtos.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\Dtos\ExchangeDtos.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Contracts" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.ContractsMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\Entities\DomainEntities.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\Entities\DomainEntities.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Contracts" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.ContractsMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Contracts\Enums.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Contracts\Enums.cs</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.Contracts"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.ContractsMessage" onclick="ToggleMessageVisibility('GitStarExchange.Contracts'); return false;">
+          Masquer 4 messages supplémentaires
+        </a></td></tr></table><a name="GitStarExchange.Data" /><h3>GitStarExchange.Data</h3><table><tr id="GitStarExchange.DataHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.Data"><td class="IconErrorEncoded"><a name="GitStarExchange.DataError" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.Data"><td class="IconErrorEncoded"><a name="GitStarExchange.DataError" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\Application.xaml</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.Data"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.DataMessage" onclick="ToggleMessageVisibility('GitStarExchange.Data'); return false;">
+          Afficher 6 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\GitStarExchange.Data.csproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\GitStarExchange.Data.csproj</span></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\AppDbContext.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\AppDbContext.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\DatabaseSeeder.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\DatabaseSeeder.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\ExchangeService.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\ExchangeService.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\GitHubApiClient.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Data\GitHubApiClient.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Data" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DataMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Data\GitStarExchange.Data.csproj:
+        </strong><span>Projet correctement migré</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.Data"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.DataMessage" onclick="ToggleMessageVisibility('GitStarExchange.Data'); return false;">
+          Masquer 6 messages supplémentaires
+        </a></td></tr></table><a name="GitStarExchange.Desktop" /><h3>GitStarExchange.Desktop</h3><table><tr id="GitStarExchange.DesktopHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.Desktop"><td class="IconErrorEncoded"><a name="GitStarExchange.DesktopError" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.Desktop"><td class="IconErrorEncoded"><a name="GitStarExchange.DesktopError" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\Application.xaml</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.Desktop"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.DesktopMessage" onclick="ToggleMessageVisibility('GitStarExchange.Desktop'); return false;">
+          Afficher 9 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj.user:
+        </strong><span>Fichier utilisateur de projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj.user</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\ApiClient.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\ApiClient.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\GrowthChartPanel.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\GrowthChartPanel.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\LoginForm.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\LoginForm.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\MainForm.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\MainForm.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\Program.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\Program.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\Theme.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Desktop\Theme.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Desktop" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.DesktopMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Desktop\GitStarExchange.Desktop.csproj:
+        </strong><span>Projet correctement migré</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.Desktop"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.DesktopMessage" onclick="ToggleMessageVisibility('GitStarExchange.Desktop'); return false;">
+          Masquer 9 messages supplémentaires
+        </a></td></tr></table><a name="GitStarExchange.Web" /><h3>GitStarExchange.Web</h3><table><tr id="GitStarExchange.WebHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="ErrorRowClassGitStarExchange.Web"><td class="IconErrorEncoded"><a name="GitStarExchange.WebError" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\App.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\App.xaml</span></td></tr><tr name="ErrorRowClassGitStarExchange.Web"><td class="IconErrorEncoded"><a name="GitStarExchange.WebError" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\Application.xaml:
+        </strong><span>Échec de la sauvegarde du fichier avec le nom C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\Application.xaml</span></td></tr><tr name="MessageRowHeaderShowGitStarExchange.Web"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="GitStarExchange.WebMessage" onclick="ToggleMessageVisibility('GitStarExchange.Web'); return false;">
+          Afficher 10 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\GitStarExchange.Web.csproj:
+        </strong><span>Fichier projet correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\GitStarExchange.Web.csproj</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\Program.cs:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\Program.cs</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\Properties\launchSettings.json:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\Properties\launchSettings.json</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\wwwroot\app.js:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\wwwroot\app.js</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\wwwroot\index.html:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\wwwroot\index.html</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\wwwroot\styles.css:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\wwwroot\styles.css</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\appsettings.json:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\appsettings.json</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\appsettings.json:
+        </strong><span>Conflit de nom du fichier de sauvegarde. Renommer le fichier en : C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\appsettings(2).json</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\appsettings.json:
+        </strong><span>Fichier correctement sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\src\GitStarExchange.Web\appsettings(2).json</span></td></tr><tr name="MessageRowClassGitStarExchange.Web" style="display: none"><td class="IconInfoEncoded"><a name="GitStarExchange.WebMessage" /></td><td class="messageCell"><strong>src\GitStarExchange.Web\GitStarExchange.Web.csproj:
+        </strong><span>Projet correctement migré</span></td></tr><tr style="display: none" name="MessageRowHeaderHideGitStarExchange.Web"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="GitStarExchange.WebMessage" onclick="ToggleMessageVisibility('GitStarExchange.Web'); return false;">
+          Masquer 10 messages supplémentaires
+        </a></td></tr></table><a name="Solution" /><h3 _locID="ProjectDisplayNameHeader">Solution</h3><table><tr id="SolutionHeaderRow"><th></th><th class="messageCell" _locID="MessageTableHeader">Message</th></tr><tr name="WarningRowClassSolution"><td class="IconWarningEncoded"><a name="SolutionWarning" /></td><td class="messageCell"><strong>GitStarExchange.sln:
+        </strong><span>Visual Studio doit apporter des changements non fonctionnels à ce projet pour lui permettre de s'ouvrir dans les versions Release de Visual Studio postérieures à Visual Studio 2010 SP1 sans affecter le comportement du projet.</span></td></tr><tr name="MessageRowHeaderShowSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="ShowAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Afficher 2 messages supplémentaires
+        </a></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>GitStarExchange.sln:
+        </strong><span>Fichier sauvegardé en tant que C:\Users\ANAS BEL AI\Desktop\.NET 2026\GitStarExchange\Backup\GitStarExchange.sln</span></td></tr><tr name="MessageRowClassSolution" style="display: none"><td class="IconInfoEncoded"><a name="SolutionMessage" /></td><td class="messageCell"><strong>GitStarExchange.sln:
+        </strong><span>Solution migrée</span></td></tr><tr style="display: none" name="MessageRowHeaderHideSolution"><td class="IconInfoEncoded" /><td class="messageCell"><a _locID="HideAdditionalMessages" href="#" name="SolutionMessage" onclick="ToggleMessageVisibility('Solution'); return false;">
+          Masquer 2 messages supplémentaires
+        </a></td></tr></table></div></div></body></html>
